@@ -1,0 +1,3 @@
+Model,Akurasi (%),Presisi (%),Recall (%),F1-Score (%),Waktu Latih (detik)
+Decision Tree,97.73,97.79,97.73,97.72,0.0131
+AdaBoost,100.0,100.0,100.0,100.0,0.8626
